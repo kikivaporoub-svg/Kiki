@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kiki • História, Guardião e Lore</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(180deg, #ffd6f4, #d6e6ff, #fff9c7, #ffffff);
+    overflow-x: hidden;
+  }
+
+  /* Estrelas flutuantes */
+  .star {
+    position: fixed;
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+    animation: floatStars 6s infinite ease-in-out;
+    opacity: 0.8;
+  }
+  @keyframes floatStars {
+    0% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-40px) scale(1.3); }
+    100% { transform: translateY(0) scale(1); }
+  }
+
+  header {
+    text-align: center;
+    padding: 40px 20px;
+    color: #ff8acb;
+    text-shadow: 0 0 8px #fff;
+  }
+
+  h1 { font-size: 3rem; margin-bottom: 10px; }
+  h2 { color: #ff64b4; margin-top: 40px; }
+
+  .container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255,255,255,0.55);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 20px rgba(255,255,255,0.6);
+  }
+
+  img.character-img {
+    width: 100%;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: 0 0 20px rgba(255,150,200,0.7);
+  }
+  
+  /* Estilo do Diário (cor de livro) */
+  .diary {
+    background: linear-gradient(180deg, #fff8ec, #f3e7d7); /* tom de papel antigo */
+    border: 1px solid rgba(0,0,0,0.06);
+    padding: 22px;
+    border-radius: 12px;
+    font-family: "Georgia", "Times New Roman", serif;
+    color: #3b2f2f;
+    line-height: 1.55;
+    box-shadow: 0 8px 30px rgba(20,15,10,0.06);
+    margin-top: 18px;
+  }
+
+  .diary h3 { color: #a84d7a; margin-top: 10px; }
+  .diary .date { color: #8b6b5a; font-size: 0.95rem; margin-bottom: 8px; }
+  .diary .entry { margin-bottom: 14px; }
+
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+
+  /* Handwritten diary modifiers */
+  .diary.handwritten {
+    font-family: 'Patrick Hand', Georgia, serif;
+    background: linear-gradient(180deg, #fff9ef, #f7efdf);
+    border-left: 6px solid rgba(168,77,122,0.12);
+    padding: 28px;
+    position: relative;
+  }
+  .diary.handwritten:before {
+    content: '';
+    position: absolute;
+    left: -18px; top: 12px; bottom: 12px;
+    width: 12px;
+    background: repeating-linear-gradient(180deg, rgba(0,0,0,0.03) 0 2px, transparent 2px 6px);
+    border-radius: 4px;
+    transform: rotate(-2deg);
+  }
+  .diary .scribble {
+    position: absolute;
+    pointer-events: none;
+    opacity: 0.18;
+  }
+  .scribble.left { left: 6px; top: 6px; transform: rotate(-6deg); }
+  .scribble.right { right: 6px; bottom: 6px; transform: rotate(6deg); }
+
+</style>
+</head>
+
+<body>
+
+<!-- Estrelas geradas automaticamente -->
+<script>
+for (let i = 0; i < 40; i++) {
+  let s = document.createElement("div");
+  s.classList.add("star");
+  s.style.left = Math.random() * 100 + "vw";
+  s.style.top = Math.random() * 100 + "vh";
+  s.style.animationDelay = (Math.random() * 4) + "s";
+  document.body.appendChild(s);
+}
+</script>
+
+<header>
+  <h1>🌟 Kiki — Lore Completa 🌟</h1>
+  <p>História • Guardião • Personalidade • Significados • Galeria</p>
+</header>
+
+<div class="container">
+  <h2>📖 História da Kiki</h2>
+  <p>
+    <!-- AQUI inserirei toda a lore que você enviou -->
+  </p>
+
+  <img src="KIKI-IMAGE-HERE" class="character-img" />
+
+  <h2>🦋 Seu Guardião — Yōsuke</h2>
+  <p>
+    Seong sempre viveu entre melodias e silêncios. Sua infância foi boa, até doce, mas calma demais — calma a ponto de doer. Algo dentro dele implorava por sentir, por algo que sacudisse o peito.
+<br><br>
+Sozinho no quarto, sussurrava: <em>“Eu queria sentir algo… qualquer coisa.”</em> E o destino ouviu.
+<br><br>
+Numa noite qualquer, buscando fugir do vazio, Seong entrou em um bar pequeno. As luzes eram fracas, o ar cheirava a madeira… e então ele ouviu <strong>a voz</strong>.
+<br><br>
+No palco estava ela: <strong>Kiki</strong>. Roupa social torta, microfone velho, mas quando cantou, o mundo inteiro pareceu prender a respiração. A música entrou no peito de Seong como um choque quente. Ele não entendeu — só sentiu.
+<br><br>
+Mais tarde, a vida fez o que faz de melhor: desmoronou tudo. Dívidas, solidão, cansaço. Até que, sem forças, Seong subiu ao topo do prédio e disse apenas: <em>“Desculpa…”</em>
+<br><br>
+Mas a história não acabou.
+<br><br>
+No silêncio entre vida e morte, uma voz suave chamou por ele: <em>“Guie ela. Cuide dela. Guarde ela… mas nunca a prenda.”</em>
+<br><br>
+Quando abriu os olhos, Seong não sentiu peso, dor ou corpo humano. Sentiu <strong>maciez</strong>. Ele havia renascido como um bichinho de pelúcia: pequeno, fofo, com pelagem confortável e olhos brilhantes como botões. E ganhou um novo nome:
+<br><br>
+<h3 style="color:#ff64b4; text-align:center;">✨ Yōsuke ✨</h3>
+<br>
+Um guardião de pelúcia — invisível ao mundo, visível apenas quando o destino permite. Não monstro, não fantasma, não humano. Apenas alguém com um propósito puro:
+<br><br>
+• Proteger Kikyouka.<br>
+• Guiar à distância.<br>
+• Cuidar sem interferir.<br>
+• Amar sem possuir.<br><br>
+Entre estrelas que só espíritos veem, Yōsuke finalmente entendeu:
+<br><br>
+<strong>A vida dele não tinha acabado. Ela estava apenas começando.</strong>
+  </p>
+
+  <h2>🌸 Personalidade e Headcanons</h2>
+  <p>
+    Kiki é uma garota intensa, sensível e caótica. Tem um quarto rosa e bagunçado, ama coisas fofas, karaokê e moda lolita. Sua cor favorita é vermelho. Mora no centro de Tokyo, mas ama chácaras. Desde pequena, luta com raiva e melancolia, transformando tudo isso em performance e presença de palco.
+  </p>
+
+  <!-- DIÁRIO DA KIKI -->
+  <section class="diary handwritten">
+    <svg class="scribble left" width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M10 90 C30 20, 90 10, 110 50" stroke="#a84d7a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+    <h2>📓 Diário da Kiki — Páginas Selecionadas</h2>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 1</strong> — Eu estou ficando louca. Só pode.</div>
+      <div>Depois do evento de hoje, deitei no camarim só pra descansar um minuto. Só um minuto. Foi quando uma voz disse: <em>“Desse jeito vai piorar, lindona.”</em> Eu tropecei, bati a cabeça na estante de maquiagem. Quando acordei… havia um bichinho de pelúcia falante no meu quarto.</div>
+    </div>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 2</strong> — Ele tem nome</div>
+      <div>Ele disse que se chama <strong>Yōsuke</strong>. Eu joguei um travesseiro nele. Ele desviou e riu. Um bichinho de pelúcia rindo. Eu quero morrer.</div>
+    </div>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 3</strong> — Ele me segue.</div>
+      <div>Ele apareceu dentro da minha bolsa, depois atrás da cortina, no chuveiro e por fim na geladeira me encarando como um gremlin. Eu gritei “PARA DE ME PERSEGUIR!” Ele respondeu: <em>“Não posso. Eu sou seu guardião.”</em></div>
+    </div>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 7</strong> — Acho que estou acostumando. Socorro.</div>
+      <div>Hoje ele disse: <em>“Você fica linda quando acredita em si mesma.”</em> Eu respondi: “Cala a boca, Yōsuke.” Mas sorri. E ele percebeu.</div>
+    </div>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 12</strong> — Hoje eu perguntei</div>
+      <div>Perguntei o que ele era. Ele disse: <em>“Alguém que falhou… e teve mais uma chance.”</em> Depois completou: <em>“E dessa vez… eu escolho ficar.”</em> Eu quase chorei. QUE ÓDIO.</div>
+    </div>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 15</strong> — Eu odeio admitir</div>
+      <div>É bom tê-lo por perto. Mesmo que eu não admita. Mesmo que eu ache tudo absurdo. Mesmo assim… é bom. E isso me assusta mais do que qualquer coisa.</div>
+    </div>
+
+    <svg class="scribble right" width="140" height="140" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><path d="M20 30 C60 10, 100 20, 120 70" stroke="#a84d7a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+    <p style="margin-top:12px;color:#6b5a50;font-size:0.95rem;">Quer que eu adicione mais páginas do diário (shows, ciúmes, cenas fofas, trechos rasgados)? Posso fazer em estilo manuscrito ou com rabiscos.</p>
+      <div class="entry">
+      <div class="date"><strong>Dia 18</strong> — Ele cantou comigo</div>
+      <div>Ensaiando sozinha, desafinei feio. Yōsuke disse: <em>“De novo. Eu te acompanho.”</em> Ele cantou. A voz dele é suave, quase um sussurro. Pela primeira vez, não me senti tão sozinha no microfone.</div>
+    </div>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 21</strong> — O show do caos</div>
+      <div>No meio do evento, meu salto QUEBROU. Ia cair feio, mas Yōsuke puxou meu vestido pra trás, me equilibrando. O público achou que foi parte da coreografia. Eu quase matei ele. Ele só disse: <em>“De nada, estrela.”</em></div>
+    </div>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 24</strong> — Ele ficou estranho hoje</div>
+      <div>Normalmente ele fala sem parar. Hoje ficou quieto. Perguntei se algo aconteceu. Ele só respondeu: <em>“Às vezes lembrar dói.”</em> Não insisti. Mas fiquei com o peito apertado.</div>
+    </div>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 27</strong> — Eu comprei um lacinho pra ele</div>
+      <div>Um rosa pastel, combinando comigo. Ele ficou olhando pro lacinho como se fosse ouro puro. Depois disse: <em>“Ninguém nunca me deu nada antes.”</em> Idiota. Fofo. Mas idiota.</div>
+    </div>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 32</strong> — Pesadelo</div>
+      <div>Sonhei que eu voltava a ser aquela versão vazia de mim mesma. Acordei chorando. Yōsuke me abraçou — ou o mais perto disso possível pra um bichinho de pelúcia. Ele disse: <em>“Eu existo pra te lembrar que você não está sozinha.”</em> Eu queria acreditar.</div>
+    </div>
+
+    <div class="entry">
+      <div class="date"><strong>Dia 40</strong> — Ele me viu sorrir de verdade</div>
+      <div>Eu estava dançando sem perceber enquanto arrumava a casa. Ele ficou olhando. Depois disse: <em>“É por isso que ainda estou aqui.”</em> Acho que nunca fiquei tão sem saber o que responder.</div>
+    </div>
+
+</section>
+
+  <h2>🔤 Significado do Nome</h2>
+  <p>
+    <!-- conteúdo -->
+  </p>
+
+  <h2>🎤 Voz, Drama-CD e Estética Vocal</h2>
+  <p>
+    <!-- conteúdo -->
+  </p>
+
+  <h2>📸 Galeria</h2>
+  <p>(As imagens serão adicionadas aqui!)</p>
+</div>
+
+</body>
+</html>
+
+![imagem](data:image/jpeg;base64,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
+
